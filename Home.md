@@ -24,7 +24,26 @@ Eight(8) 120 Ohm Resistors
 
 Eighteen(18) Varying length wires
 
+If you have none of the materials listed above, expect to pay around $70 if purchasing from Amazon only. 
+
 Alright! Once you have gathered all of the material it is time to start referring to other images and sources on this wiki page. Below you will see the order in which to go to each source and the directions to follow for each step. You're already half way finished!
+
+Step One: Build the circuits. Refer to the images labelled transmitter_circuit and receiver_circuit. Follow these precisely and your code should make the module work immediately. If you prefer different pins simply change the code accordingly.
+
+Step Two: Go to http://www.airspayce.com/mikem/arduino/RadioHead/RadioHead-1.61.zip After downloading simply open the Arduino IDE and install the library into your Arduino software.
+
+Step Three: Copy and past the two sets of code labelled transmitter_code and receiver_code into the Arduino IDE.
+
+Step Four: Upload the code to the circuits, be sure to load transmitter_code to the transmitting Arduino and the receiver_code to the receiving Arduino.
+
+Okay! This should conclude your project. Each button you press should correspond to a different LED. The interesting part of this project is its expandability. By this I mean you can use this to create a remote control car, nurf gun turret, airplane, helicopter, or even a car's key fob. All this would require is changing the LEDs out for other things such as motors or latches. 
+
+I hope you have found this wiki helpful, the sources I used for the project are listed below. The code from their websites are heavily modified by me and will not work with the set up of this tutorial. However they do link to other great resources for many more cool project ideas.
+
+Sources:
+http://www.electronicsmayhem.com/?p=100
+http://randomnerdtutorials.com/rf-433mhz-transmitter-receiver-module-with-arduino/
+https://www.amazon.com/gp/product/B01DKC2EY4/ref=oh_aui_detailpage_o07_s00?ie=UTF8&psc=1
 
 
 
