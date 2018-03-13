@@ -39,7 +39,9 @@ Step Four: Upload the code to the circuits, be sure to load transmitter_code to 
 The video below should give you an idea of what your project should do.
 https://www.youtube.com/watch?v=PnpVkA4EzLk
 
-Okay! This should conclude your project. When a button is pressed the corresponding LED should turn on and then turn off when the button is released. Each button you press should correspond to a different LED. The amazing part of this project is its expandability. By this I mean you can use this to create a remote control car, nurf gun turret, airplane, helicopter, or even a car's key fob. All of these projects would simply require changing the LEDs out for other things such as motors or latches. 
+The transmitter transmits a bit-sequence, or more basically, a unique number for each button pressed. When the button is not pressed the transmitter is constantly sending a unique number out saying that nothing is being pressed. The receiver takes in these numbers and matches the unique code to a function, in this case turning on an LED. When a button is not being pressed on the transmitter it is doing the same, but telling the receiver not to do anything. This is similar to how most wireless remotes work, and therefore can be easily changed for different functions. LEDs in this case are very simple but represent a greater idea and allow for easy expandability and function. 
+
+Okay! This should conclude your project. When a button is pressed the corresponding LED should turn on and then turn off when the button is released. Each button you press should correspond to a different LED. The amazing part of this project is its expandability. By this I mean you can use this to create a remote control car, nurf gun turret, airplane, helicopter, or even a car's key fob. All of these projects would simply require changing the LEDs out for other things such as motors or latches.
 
 I hope you have found this wiki helpful, the sources I used for the project are listed below. The code from their websites are heavily modified by me and will not work with the set up of this tutorial. However they do link to other great resources for many more cool project ideas.
 
