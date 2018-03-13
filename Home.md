@@ -36,7 +36,7 @@ Step Three: Copy and past the two sets of code labelled transmitter_code and rec
 
 Step Four: Upload the code to the circuits, be sure to load transmitter_code to the transmitting Arduino and the receiver_code to the receiving Arduino.
 
-Okay! This should conclude your project. Each button you press should correspond to a different LED. The interesting part of this project is its expandability. By this I mean you can use this to create a remote control car, nurf gun turret, airplane, helicopter, or even a car's key fob. All this would require is changing the LEDs out for other things such as motors or latches. 
+Okay! This should conclude your project. When a button is pressed the corresponding LED should turn on and then turn off when the button is released. Each button you press should correspond to a different LED. The amazing part of this project is its expandability. By this I mean you can use this to create a remote control car, nurf gun turret, airplane, helicopter, or even a car's key fob. All of these projects would simply require changing the LEDs out for other things such as motors or latches. 
 
 I hope you have found this wiki helpful, the sources I used for the project are listed below. The code from their websites are heavily modified by me and will not work with the set up of this tutorial. However they do link to other great resources for many more cool project ideas.
 
