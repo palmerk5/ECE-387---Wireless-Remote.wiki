@@ -30,7 +30,7 @@ Alright! Once you have gathered all of the material it is time to start referrin
 
 Step One: Build the circuits. Refer to the images labelled transmitter_circuit and receiver_circuit. Follow these precisely and your code should make the module work immediately. If you prefer different pins simply change the code accordingly.
 
-Step Two: Go to http://www.airspayce.com/mikem/arduino/RadioHead/RadioHead-1.61.zip After downloading simply open the Arduino IDE and install the library into your Arduino software.
+Step Two: Go to http://www.instructables.com/id/Arduino-433Mhz-Wireless-Communication-Rc-Switch/ After downloading simply open the Arduino IDE and install the library into your Arduino software.
 
 Step Three: Copy and past the two sets of code labelled transmitter_code and receiver_code into the Arduino IDE.
 
@@ -49,6 +49,7 @@ Sources:
 http://www.electronicsmayhem.com/?p=100
 http://randomnerdtutorials.com/rf-433mhz-transmitter-receiver-module-with-arduino/
 https://www.amazon.com/gp/product/B01DKC2EY4/ref=oh_aui_detailpage_o07_s00?ie=UTF8&psc=1
+http://www.instructables.com/id/Arduino-433Mhz-Wireless-Communication-Rc-Switch/
 
 
 
